@@ -2,6 +2,7 @@
 // @name         CnC-TA-RuineCleaner
 // @namespace    https://github.com/Harzi66
 // @version      0.3.6
+// @author       Harzi66
 // @description  Find, remove and restore ruins using an independent session history.
 // @downloadURL  https://raw.githubusercontent.com/Harzi66/CnC-TA-RuineCleaner/main/CnC-TA-RuineCleaner.user.js
 // @updateURL    https://raw.githubusercontent.com/Harzi66/CnC-TA-RuineCleaner/main/CnC-TA-RuineCleaner.user.js
