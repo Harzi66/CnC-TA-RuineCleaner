@@ -71,7 +71,7 @@ Mit **Ruinen entfernen** werden die gefundenen Ruinen nacheinander aus der lokal
 
 ## Version
 
-**Aktuelle Version: 0.3.6**
+**Aktuelle Version: 0.3.11**
 
 ## Repository
 
