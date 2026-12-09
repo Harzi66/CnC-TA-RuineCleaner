@@ -78,3 +78,10 @@ Mit **Ruinen entfernen** werden die gefundenen Ruinen nacheinander aus der lokal
 [Harzi66 / CnC-TA-RuineCleaner](https://github.com/Harzi66/CnC-TA-RuineCleaner)
 
 
+
+
+## Lizenz
+
+Die eigenen, von Harzi / Harzi66 erstellten Bestandteile dieses Projekts unterliegen der [Harzi Free Use License](LICENSE). Private und sonstige nicht-kommerzielle Nutzung ist kostenlos gestattet. Jede kommerzielle Nutzung dieser eigenen Bestandteile bedarf der vorherigen ausdrücklichen schriftlichen Erlaubnis von Harzi / Harzi66.
+
+Eingebundene oder mitgelieferte Scripts, Bibliotheken, Frameworks, Assets und sonstige Fremdkomponenten sind ausdrücklich ausgenommen und behalten ihre jeweiligen Urheberrechts- und Lizenzbedingungen. Die Harzi Free Use License ersetzt oder beschränkt keine Rechte Dritter.
